@@ -12,8 +12,9 @@ const NavigationBar = () => {
                     </button>
                     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
                         <div class="navbar-nav">
-                            <a class="nav-link active" aria-current="page" href="/">AddDonar</a>
-                            <a class="nav-link" href="/vi">ViewAllDonar</a>
+                            <Link class="nav-link active" aria-current="page" to="/">Home</Link>
+                            <Link class="nav-link" to="/ad">AddDonar</Link>
+                            <Link class="nav-link" to="/vi">ViewAllDonar</Link>
 
                         </div>
                     </div>

@@ -6,14 +6,21 @@ import './App.css'
 import NavigationBar from './components/NavigationBar'
 import AddDonar from './components/AddDonar'
 import ViewAllDonar from './components/ViewAllDonar'
+import Home from './components/Home'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <AddDonar/>
-      <ViewAllDonar/>
+     <BrowserRouter>
+     <Routes>
+      <Route path='/' element={<Home/>}/>
+      <Route path='ad' element={<AddDonar/>}/>
+      <Route path='vi' element={<ViewAllDonar/>}/>
+     </Routes>
+     </BrowserRouter>
       
      
     </>
