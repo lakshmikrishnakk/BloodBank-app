@@ -5,6 +5,7 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import NavigationBar from './components/NavigationBar'
 import AddDonar from './components/AddDonar'
+import ViewAllDonar from './components/ViewAllDonar'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -12,6 +13,7 @@ function App() {
   return (
     <>
       <AddDonar/>
+      <ViewAllDonar/>
       
      
     </>
